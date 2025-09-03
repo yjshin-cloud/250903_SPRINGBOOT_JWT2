@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: springjwt2
+jwt:
+  secret:
+  access-token-expiration: 3600000
